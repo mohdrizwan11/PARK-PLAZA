@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "CP Park - Connaught Place",
+    "city": "Delhi",
+    "address": "A-Block, Connaught Place, Delhi",
+    "pricePerHour": 40,
+    "distance": "500m",
+    "type": "Underground",
+    "available": true,
+    "rating": 4.5,
+    "features": ["24x7", "EV Charging", "CCTV"]
+  },
+  {
+    "id": 2,
+    "name": "Bandra Lot",
+    "city": "Mumbai",
+    "address": "Bandra West, Mumbai",
+    "pricePerHour": 60,
+    "distance": "1.2km",
+    "type": "Open",
+    "available": false,
+    "rating": 4.2,
+    "features": ["CCTV", "Security"]
+  },
+  {
+    "id": 3,
+    "name": "MG Road Parking",
+    "city": "Bangalore",
+    "address": "MG Road, Bangalore",
+    "pricePerHour": 50,
+    "distance": "800m",
+    "type": "Multi-storey",
+    "available": true,
+    "rating": 4.7,
+    "features": ["24x7", "EV Charging", "CCTV", "Security"]
+  }
+]
